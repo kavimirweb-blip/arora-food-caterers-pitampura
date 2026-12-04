@@ -21,7 +21,7 @@ nav a{color:inherit;text-decoration:none;margin-right:24px;font-size:15px}
 .hero{position:relative;height:calc(100svh - 62px);min-height:620px;overflow:hidden;color:#fff;display:grid;place-items:center;text-align:center;isolation:isolate}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3;animation:zoom 14s ease-out both}
 @keyframes zoom{from{transform:scale(1.18)}}
-.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(#2a040dbb,#2a040ddd);z-index:-2}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,#2a040daa 0 25%,#2a040d66 60%,#2a040dbb);z-index:-2}
 .curtain{position:absolute;top:0;bottom:0;width:51%;z-index:5;background:repeating-linear-gradient(90deg,#7d0f31 0 18px,#a5163f 38px,#5d0a24 62px);animation:open 1.9s .5s cubic-bezier(.7,0,.2,1) forwards;border-bottom:8px solid var(--g)}
 .curtain.l{left:0;transform-origin:left}.curtain.r{right:0;transform-origin:right}
 @keyframes open{to{transform:scaleX(.09)}}
